@@ -1,0 +1,27 @@
+{
+  "name": "smart-healthcare-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "seed:admin": "node ./src/scripts/seedAdmin.js",
+    "seed:admin:reset": "node ./src/scripts/seedAdmin.js --reset",
+    "seed:samples": "node ./src/scripts/generateSampleData.js --count 250",
+    "purge:samples": "node ./src/scripts/purgeSampleData.js"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "helmet": "^7.2.0",
+    "mongoose": "^8.5.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

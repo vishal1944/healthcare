@@ -1,0 +1,33 @@
+# Environment files (do NOT commit secrets)
+.env
+.env.local
+.env.test
+
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Coverage
+coverage/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Optional: lockfiles (uncomment if you don't want lockfiles tracked)
+# package-lock.json
+# yarn.lock
